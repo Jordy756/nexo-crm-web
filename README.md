@@ -150,7 +150,3 @@ Copyright (c) 2026 Jordy Castro
 ## 👨‍💻 Autor
 
 **Jordy Castro**
-
----
-
-_Hecho con ❤️ usando Astro + Tailwind CSS_
